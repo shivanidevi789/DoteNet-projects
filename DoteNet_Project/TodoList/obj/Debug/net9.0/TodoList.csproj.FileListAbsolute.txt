@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\TodoList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\TodoList.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\TodoList.AssemblyInfo.cs
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\TodoList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\bin\Debug\net9.0\TodoList.exe
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\bin\Debug\net9.0\TodoList.deps.json
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\bin\Debug\net9.0\TodoList.runtimeconfig.json
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\bin\Debug\net9.0\TodoList.dll
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\bin\Debug\net9.0\TodoList.pdb
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\TodoList.dll
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\refint\TodoList.dll
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\TodoList.pdb
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\TodoList.genruntimeconfig.cache
+C:\Users\user\Desktop\CODE\asp.net\z.p\TodoList\obj\Debug\net9.0\ref\TodoList.dll
